@@ -1,0 +1,389 @@
+/* PasswordReset.css */
+.reset-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.left-section {
+  flex: 1;
+  background-color: #f0f4f8;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  position: relative;
+}
+
+.logo {
+  margin-top: 38PX;
+  margin-left: 45PX;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 2rem;
+  text-decoration: underline;
+  text-decoration-color: grey;
+  text-decoration-thickness: 5PX;
+}
+
+.illustration {
+  width: 5%;
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.illustration img {
+ width: 100%;   /* image ko responsive banata hai */
+}
+
+
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.right-section {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.sign-up-text {
+  color: #757575;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sign-up-btn {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  border: 1px solid #170BF5;
+  color: #757575;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.sign-up-btn:hover {
+  background-color: #4a6fa5;
+  color: white;
+}
+
+.form-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #170BF5;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: #000000;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+  font-weight: 400;
+  font-size:large;
+}
+.input-group label{
+  margin-bottom: 8PX;
+  color: #333;
+}
+
+.reset-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.reset-form label{
+  margin-bottom: 2px;
+
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+input {
+  width: 100%;
+  padding: 1rem 1rem 1rem 3rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  margin-top: 8px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a6fa5;
+}
+
+.reset-btn {
+  
+  
+  background-color: #2B4050;
+  color: #FFF;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 82px;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.reset-btn:hover {
+  background-color: #3a5a8c;
+}
+
+@media (max-width: 768px) {
+  .password-reset-container {
+    flex-direction: column;
+  }
+  
+  .left-section {
+    display: none;
+  }
+  
+  .form-container {
+    max-width: 100%;
+  }
+}
+
+
+
+/*  */
+/* PasswordReset.css */
+.password-reset-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Left section */
+.left-section {
+  flex: 1;
+  background-color: #f0f4f8;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  position: relative;
+}
+
+.logo {
+  margin-top: 38px;
+  margin-left: 45px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 2rem;
+  text-decoration: underline;
+  text-decoration-color: grey;
+  text-decoration-thickness: 5px;
+}
+
+.illustration {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.illustration img {
+  max-width: 70%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+/* Right section */
+.right-section {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.sign-up-btn {
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  border: 1px solid #170BF5;
+  color: #757575;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.sign-up-btn:hover {
+  background-color: #4a6fa5;
+  color: white;
+}
+
+.form-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #170BF5;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: #000000;
+  margin-bottom: 2rem;
+  line-height: 1.5;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  margin-bottom: 8px;
+  color: #333;
+}
+.boom{
+  margin-top: 10px;
+}
+.boom2{
+  margin-top:20px
+}
+input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a6fa5;
+}
+
+.reset-btn {
+  width: 50%;
+  padding: 1rem;
+  background-color: #2B4050;
+  color: #FFF;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.reset-btn:hover {
+  background-color: #3a5a8c;
+}
+
+/* 🔹 Responsive Styles
+@media (max-width: 1024px) {
+  .illustration img {
+    max-width: 90%;
+  }
+
+  .form-container {
+    max-width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .password-reset-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .left-section {
+    display: none;
+  }
+
+  .right-section {
+    padding: 1.5rem;
+    width: 100%;
+  }
+
+  .form-container {
+    max-width: 100%;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .reset-btn {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  input {
+    padding: 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  .reset-btn {
+    font-size: 0.9rem;
+    padding: 0.8rem;
+  }
+} */
